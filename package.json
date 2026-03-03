@@ -1,0 +1,24 @@
+{
+  "name": "privy-polymarket",
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "tsx scripts/1-setup.ts",
+    "bridge-in": "tsx scripts/2-bridge-in.ts",
+    "bet": "tsx scripts/3-bet.ts",
+    "redeem": "tsx scripts/4-redeem.ts"
+  },
+  "dependencies": {
+    "@polymarket/clob-client": "latest",
+    "@polymarket/builder-relayer-client": "latest",
+    "@privy-io/server-auth": "latest",
+    "@solana/web3.js": "^1.95.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^5.7.2",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "tsx": "^4.15.7",
+    "typescript": "^5.5.3"
+  }
+}
